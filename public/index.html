@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Pollos y Brasas</title>
+<meta name="claude:search" content="Carta web con fotos de la pollería Pollos y Brasas, como una app de delivery. El cliente busca platos, abre cada uno, elige sabores, ve su pedido con el envío y lo manda por WhatsApp. Portada con foto de pollo a la brasa, fondo oscuro de brasa, rojo y amarillo. También: menú digital, carta de restaurante.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Lilita+One&display=swap">
+<style>
+:root{color-scheme:dark;--red:#d8161d;--sun:#ffc526;--bg:#170806;--card:#2a110e;--ink:#fff4ea;--soft:#dcb9ab;--line:#4a221c;--g:max(16px,calc((100vw - 1120px)/2))}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;scroll-behavior:smooth}html:has(dialog[open]){overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.big{font-family:"Lilita One",Figtree,sans-serif;font-weight:400;line-height:1;margin:0}p{margin:0}
+button,input,textarea{font:inherit;color:inherit}button{border:0;cursor:pointer;touch-action:manipulation;padding:0}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}[hidden]{display:none!important}
+.ph{display:block;overflow:hidden;background:#4a1f19}.ph img{display:block;width:100%;height:auto}
+.go{display:flex;justify-content:space-between;gap:12px;width:100%;background:var(--sun);color:#3d0508;font-weight:800;font-size:18px;border-radius:14px;padding:16px 20px;text-decoration:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+header{position:relative;height:clamp(330px,88vw,470px);overflow:hidden;background:#2a110e}
+header img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 42%}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(#17080600 38%,#170806d9 74%,#170806)}
+header div{position:absolute;z-index:1;inset:auto var(--g) 0;padding-bottom:6px}
+h1{font-size:clamp(46px,12.6vw,88px);text-shadow:0 3px 18px #000a}
+header p{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-weight:600}
+@media(min-width:760px){header img{object-fit:cover;object-position:50% 48%}header::after{background:linear-gradient(90deg,#170806 38.5%,#17080600 66%),linear-gradient(#17080600 60%,#170806)}header div{bottom:44px;max-width:520px}header img{left:38%;width:62%}}
+#find{display:block;margin:16px var(--g) 0;position:relative}#find svg{position:absolute;left:16px;top:14px}
+#q{width:100%;height:50px;border:1px solid var(--line);border-radius:25px;background:var(--card);padding:0 18px 0 48px;font-size:16px}#q::placeholder{color:var(--soft);opacity:1}
+</style>
+<header><img src="img/portada.webp" alt="Pollo a la brasa entero con papas fritas, ensalada y cremas"><div><h1>Pollos y Brasas</h1><p><span id="hours"></span><span id="ship"></span></p></div></header>
+<label id="find" aria-label="Buscar en la carta"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="#dcb9ab" stroke-width="2.4" stroke-linecap="round"><circle cx="9.5" cy="9.5" r="6.5"/><path d="M15 15l5 5"/></svg><input id="q" type="search" placeholder="¿Qué se te antoja?" autocomplete="off"></label>
+
+<style>
+nav{position:sticky;top:0;z-index:2;background:var(--bg);margin-top:8px;box-shadow:0 1px 0 var(--line)}
+#tabs{position:relative;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:9px var(--g)}
+nav a{flex:none;display:flex;align-items:center;gap:8px;height:48px;padding:4px 16px 4px 4px;border-radius:24px;background:var(--card);color:var(--ink);font-weight:600;text-decoration:none}
+nav a .ph{width:40px;height:40px;border-radius:50%}nav a.on{background:var(--red);color:#fff}
+main{padding:0 var(--g) 40px}#note{color:var(--soft);font-size:13px;margin-top:14px}
+section{padding-top:28px}h2{font-size:30px;margin-bottom:14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.d{position:relative;background:var(--card);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.d .ph{aspect-ratio:1}.d .o{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start;width:100%;text-align:start;background:none;flex:1;padding:11px 12px 14px}.d .o::before{content:"";position:absolute;inset:0;border-radius:18px}
+.d b{display:block;font-size:16px;line-height:1.2}.d span{display:block;color:var(--soft);font-size:14px;line-height:1.3;margin-top:3px}.d em{display:block;font-style:normal;font-weight:800;font-size:18px;color:var(--sun);margin-top:8px}
+.a{position:absolute;right:10px;z-index:1;width:46px;height:46px;border-radius:50%;background:var(--red);color:#fff;font-weight:800;font-size:18px;box-shadow:0 4px 12px #0008;display:grid;place-items:center}.a.n{background:var(--sun);color:#3d0508}
+.d:not(.p) .pic{position:relative}.d .pic .a{bottom:10px}
+@media(max-width:699px){.wide{grid-column:1/-1}.wide .ph{aspect-ratio:8/5}.wide b{font-size:20px}.wide span{font-size:15px}}
+@media(min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}}
+#promos .grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-inline:calc(-1*var(--g));padding-inline:var(--g);scroll-padding-inline:var(--g)}
+.p{flex:none;width:min(82vw,380px);scroll-snap-align:start}.p .ph{aspect-ratio:1}.p .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 38%,#170806b8 66%,#170806f2)}
+.p .o{position:absolute;inset:auto 0 0;padding:0 76px 18px 18px}.p .o{justify-content:flex-end}.p b{font:400 27px/1.05 "Lilita One",Figtree,sans-serif}.p span{color:#fff;font-size:15px}.p em{font-size:25px;margin-top:6px}.p .a{right:16px;bottom:18px;width:52px;height:52px}
+.p .big{position:absolute;top:14px;left:14px;background:var(--red);color:#fff;font-size:44px;padding:9px 14px 7px;border-radius:14px;transform:rotate(-4deg);box-shadow:0 6px 18px #0008;margin:0}
+footer{background:var(--red);color:#fff;padding:32px var(--g) 116px}footer h2{margin-bottom:8px}
+#bar{position:fixed;z-index:3;inset:auto max(12px,calc((100vw - 560px)/2)) calc(12px + env(safe-area-inset-bottom,0px));width:auto;box-shadow:0 8px 28px #000a}
+</style>
+<nav aria-label="Secciones"><div id="tabs"></div></nav>
+<main><p id="note" hidden>Carta de muestra: los precios (salvo el 2x1 en pizzas), el horario y el envío son ejemplos por confirmar.</p><div id="menu"><p>Cargando la carta…</p></div></main>
+<footer><h2>Pollos y Brasas</h2><p>Haz tu pedido desde esta carta y termínalo por WhatsApp. Pagas al recibirlo.</p><p id="hours2"></p></footer>
+<button id="bar" class="go" hidden><span id="n"></span><span id="t"></span></button>
+
+<style>
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:520px;max-height:92dvh;background:var(--bg);color:var(--ink);border-radius:24px 24px 0 0;overflow-y:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0009}dialog[open]{animation:up .22s ease-out}@keyframes up{from{transform:translateY(60px);opacity:.4}}
+@media(min-width:700px){dialog{margin:auto;border-radius:24px}}
+.close{position:sticky;top:12px;float:right;margin:12px 12px -56px 0;z-index:3;width:44px;height:44px;border-radius:50%;background:#170806cc;color:#fff;font-size:26px;line-height:1}
+#dish .ph{aspect-ratio:4/3}.in{padding:20px 18px calc(20px + env(safe-area-inset-bottom,0px))}h3{font-size:32px}.in>p{color:var(--soft);margin-top:6px}
+fieldset{border:0;padding:0;margin:18px 0 0}legend{font-weight:800;margin-bottom:8px;padding:0}.ch{display:flex;flex-wrap:wrap;gap:8px}
+.ch label{margin:0;position:relative}.ch input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}.ch span{display:block;padding:11px 16px;border-radius:22px;background:var(--card);border:2px solid var(--line);font-weight:600}.ch input:checked+span{border-color:var(--sun);background:#4a221c}.ch input:focus-visible+span{outline:3px solid var(--sun)}
+.f{display:block;font-weight:600;margin-top:14px}.f input,.f textarea{display:block;width:100%;margin-top:5px;border:1px solid var(--line);border-radius:12px;background:var(--card);padding:12px 14px;font-size:16px;font-weight:400}
+.buy{display:flex;gap:12px;margin-top:20px;align-items:center}.st{flex:none;display:flex;align-items:center;background:var(--card);border-radius:24px}.st button{width:44px;height:44px;font-size:24px;font-weight:800;background:none;line-height:1}.st output{min-width:26px;text-align:center;font-weight:800;font-size:18px}
+#ls{list-style:none;margin:14px 0 0;padding:0}#ls li{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}#ls .ph{width:56px;height:56px;border-radius:12px}#ls b{display:block;line-height:1.2}#ls small{display:block;color:var(--soft);font-size:14px}#ls em{font-style:normal;font-weight:800;color:var(--sun)}
+dl{display:grid;grid-template-columns:1fr auto;gap:6px;margin:14px 0 4px}dd{margin:0;text-align:end}dl .t{font-weight:800;font-size:23px}
+#cod{margin-top:18px;font-weight:600}#send{margin-top:14px;justify-content:center;cursor:pointer}#msg{color:var(--ink)!important;margin-top:12px!important;font-weight:600;white-space:pre-line;overflow-wrap:anywhere}
+</style>
+<dialog id="dish" aria-labelledby="dn"><button class="close" aria-label="Cerrar">×</button><div id="dp"></div><div class="in"><h3 id="dn"></h3><p id="dd"></p><form id="df"><div id="op"></div><label class="f" for="dnote">Indicaciones (opcional)<input id="dnote" maxlength="80" placeholder="Ej.: sin ensalada, más ají"></label><div class="buy"><div class="st"><button type="button" id="dm" aria-label="Quitar uno">−</button><output id="dq">1</output><button type="button" id="du" aria-label="Agregar uno">+</button></div><button class="go" id="da"><span>Agregar</span><span id="dt"></span></button></div></form></div></dialog>
+<dialog id="cart" aria-labelledby="cn"><button class="close" aria-label="Cerrar">×</button><div class="in"><h3 id="cn">Tu pedido</h3><ul id="ls"></ul><dl id="sum"></dl>
+<form id="f" novalidate><label class="f" for="name">Tu nombre<input id="name" autocomplete="name" maxlength="60"></label><label class="f" for="addr">Dirección y distrito<input id="addr" autocomplete="street-address" maxlength="160"></label><label class="f" for="ref">Referencia (opcional)<input id="ref" maxlength="160" placeholder="Ej.: puerta verde, frente al parque"></label><p id="cod">Pagas al recibir tu pedido. No pedimos pagos por adelantado.</p><a id="send" class="go" role="button" tabindex="0">Pedir por WhatsApp</a><p id="msg" role="status"></p></form></div></dialog>
+
+<script>
+{
+const $=i=>document.getElementById(i),soles=n=>'S/ '+n.toFixed(2),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const flat=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const clean=s=>s.replace(/[()\[\]\s]+/g,' ').trim(),KEY='pyb-pedido-2',fields=['name','addr','ref'];
+let M,all=new Map(),cart=[],cur,qty=1;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify({cart,f:fields.map(i=>$(i).value)}))}catch{}};
+const load=()=>{try{const s=JSON.parse(localStorage.getItem(KEY));if(s){cart=s.cart.filter(l=>all.has(l.id)&&l.q>0).map(l=>({id:l.id,q:Math.min(30,l.q|0),n:clean(String(l.n||''))}));fields.forEach((i,k)=>$(i).value=s.f[k]||'')}}catch{cart=[]}};
+// Cada sección es una tira de fotos cuadradas; off centra el recorte si el marco no es cuadrado
+const pic=(p,off=0,lazy=1)=>`<i class="ph"><img src="img/${esc(p.s)}.webp" width="600" height="${600*p.c}" alt="" ${lazy?'loading="lazy"':''} style="transform:translateY(-${(p.i+off)*100/p.c}%)"></i>`;
+const sub=()=>cart.reduce((a,l)=>a+all.get(l.id).precio*l.q,0),count=id=>cart.reduce((a,l)=>a+(!id||l.id===id?l.q:0),0);
+function add(id,q,n){const l=cart.find(l=>l.id===id&&l.n===n);if(l)l.q=Math.min(30,l.q+q);else cart.push({id,q,n});draw()}
+// El bot lee este formato: "2 x [p1] Pollo entero (sin ensalada)"
+const text=()=>['PEDIDO WEB',...cart.map(l=>`${l.q} x [${l.id}] ${all.get(l.id).nombre}${l.n?` (${l.n})`:''}`),'Nombre: '+clean($('name').value),'Dirección: '+clean($('addr').value),...($('ref').value.trim()?['Referencia: '+clean($('ref').value)]:[]),'Total: '+soles(sub()+M.envio)].join('\n');
+const card=(p,cls)=>{const promo=p.s==='promos';return `<div class="d ${cls}"><div class="pic">${pic(p,cls==='wide'&&innerWidth<700?.1875:0,!promo)}${promo?'':plus(p)}</div>${p.sello?`<span class="big">${esc(p.sello)}</span>`:''}<button class="o" data-o="${esc(p.id)}"><b>${esc(p.nombre)}</b><span>${esc(p.detalle)}</span><em>${soles(p.precio)}</em></button>${promo?plus(p):''}</div>`};
+const plus=p=>`<button class="a" data-a="${esc(p.id)}" aria-label="Agregar ${esc(p.nombre)}">+</button>`;
+const wide=(i,n)=>n%2?i===0:n===4&&(i===0||i===3);
+function menu(){
+ const q=flat($('q').value.trim());
+ if(q){const r=[...all.values()].filter(p=>flat(p.nombre+' '+p.detalle+' '+p.sn).includes(q)&&p.s!=='promos').slice(0,30);
+  $('menu').innerHTML=`<section><h2>${r.length?'Resultados':'No encontramos ese plato'}</h2><div class="grid">${r.map(p=>card(p,'')).join('')}</div></section>`}
+ else $('menu').innerHTML=M.secciones.map(s=>`<section id="${esc(s.id)}"><h2>${esc(s.nombre)}</h2><div class="grid">${s.platos.map((p,i)=>card(p,s.id==='promos'?'p':wide(i,s.platos.length)?'wide':'')).join('')}</div></section>`).join('');
+ mark.disconnect();document.querySelectorAll('section[id]').forEach(s=>mark.observe(s));draw();
+}
+const mark=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting)for(const a of $('tabs').children){const on=a.hash==='#'+e.target.id;a.classList.toggle('on',on);if(on)$('tabs').scrollTo({left:a.offsetLeft-$('tabs').clientWidth/2+a.offsetWidth/2,behavior:'smooth'})}},{rootMargin:'-25% 0px -70%'});
+function draw(){
+ document.querySelectorAll('[data-a]').forEach(b=>{const n=count(b.dataset.a);b.textContent=n||'+';b.style.fontSize=n?'':'28px';b.classList.toggle('n',!!n)});
+ const n=count();$('bar').hidden=!n;$('n').textContent=`Ver pedido (${n})`;$('t').textContent=soles(sub());
+ $('ls').innerHTML=cart.map((l,i)=>{const p=all.get(l.id);return `<li>${pic(p)}<div><b>${esc(p.nombre)}</b>${l.n?`<small>${esc(l.n)}</small>`:''}<em>${soles(p.precio*l.q)}</em></div><div class="st"><button type="button" data-l="${i}" data-v="-1" aria-label="Quitar uno">−</button><output>${l.q}</output><button type="button" data-l="${i}" data-v="1" aria-label="Agregar uno">+</button></div></li>`}).join('');
+ $('sum').innerHTML=`<dt>Platos</dt><dd>${soles(sub())}</dd><dt>Envío</dt><dd>${soles(M.envio)}</dd><dt class="t">Total</dt><dd class="t">${soles(sub()+M.envio)}</dd>`;
+ link();save();
+}
+function link(){const a=$('send');if(cart.length&&$('name').value.trim()&&$('addr').value.trim()&&M.whatsapp){a.href=`https://wa.me/${M.whatsapp}?text=${encodeURIComponent(text())}`;a.target='_blank';a.rel='noopener'}else a.removeAttribute('href')}
+const setQ=v=>{qty=Math.max(1,Math.min(30,v));$('dq').textContent=qty;$('dt').textContent=soles(cur.precio*qty)};
+function open(id){cur=all.get(id);$('dp').innerHTML=pic(cur,.125);$('dn').textContent=cur.nombre;$('dd').textContent=cur.detalle;$('dnote').value='';
+ $('op').innerHTML=(cur.elige||[]).map((g,k)=>`<fieldset><legend>${esc(g.titulo)}</legend><div class="ch">${g.de.map((o,j)=>`<label><input type="radio" name="g${k}" value="${esc(o)}" ${j===Math.min(k,g.de.length-1)?'checked':''}><span>${esc(o)}</span></label>`).join('')}</div></fieldset>`).join('');
+ setQ(1);$('dish').showModal();$('dish').scrollTop=0}
+$('menu').addEventListener('click',e=>{const a=e.target.closest('[data-a]'),o=e.target.closest('[data-o]');if(a){all.get(a.dataset.a).elige?open(a.dataset.a):add(a.dataset.a,1,'')}else if(o)open(o.dataset.o)});
+$('dm').onclick=()=>setQ(qty-1);$('du').onclick=()=>setQ(qty+1);
+$('df').addEventListener('submit',e=>{e.preventDefault();const s=[...$('op').querySelectorAll('input:checked')].map(i=>i.value).join(' + ');add(cur.id,qty,[s,clean($('dnote').value)].filter(Boolean).join(', '));$('dish').close()});
+$('bar').onclick=()=>{$('msg').textContent='';$('cart').showModal();$('cart').scrollTop=0};
+$('ls').addEventListener('click',e=>{const b=e.target.closest('[data-l]');if(!b)return;const l=cart[b.dataset.l];l.q=Math.min(30,l.q+ +b.dataset.v);if(l.q<1)cart.splice(b.dataset.l,1);$('msg').textContent='';draw();if(!cart.length)$('cart').close()});
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d||e.target.closest('.close'))d.close()}));
+$('send').addEventListener('click',e=>{const miss=!$('name').value.trim()?['name','Escribe tu nombre.']:!$('addr').value.trim()?['addr','Escribe tu dirección.']:0;
+ if(miss){e.preventDefault();$('msg').textContent=miss[1];$(miss[0]).focus();return}
+ if(!M.whatsapp){e.preventDefault();$('msg').textContent='Falta poner el número de WhatsApp. Este es el mensaje que se enviará:\n\n'+text();return}
+ $('msg').textContent='Se abrirá WhatsApp. Toca enviar para que nos llegue tu pedido.'});
+$('send').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&!$('send').hasAttribute('href')){e.preventDefault();$('send').click()}});
+$('f').addEventListener('submit',e=>e.preventDefault());$('f').addEventListener('input',()=>{$('msg').textContent='';link();save()});
+$('q').addEventListener('input',()=>{if(M)menu()});
+$('tabs').addEventListener('click',()=>{if($('q').value){$('q').value='';menu()}});
+fetch('menu.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ M=d;for(const s of d.secciones)s.platos.forEach((p,i)=>all.set(p.id,Object.assign(p,{s:s.id,sn:s.nombre,i,c:s.platos.length})));
+ $('hours').textContent=$('hours2').textContent=d.horario;$('ship').textContent='Envío '+soles(d.envio);$('note').hidden=!d.ejemplo;
+ $('tabs').innerHTML=d.secciones.map((s,i)=>`<a href="#${esc(s.id)}"><i class="ph"><img src="img/iconos.webp" width="120" height="${120*d.secciones.length}" alt="" style="transform:translateY(-${i*100/d.secciones.length}%)"></i>${esc(s.nombre)}</a>`).join('');
+ load();menu();
+}).catch(()=>{$('menu').innerHTML='<p>No se pudo cargar la carta. Vuelve a abrir la página.</p>'});
+}
+</script>
+</body></html>

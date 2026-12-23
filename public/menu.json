@@ -1,0 +1,533 @@
+{
+ "nombre": "Pollos y Brasas",
+ "whatsapp": "51992903995",
+ "horario": "Todos los días, 12:00 m. a 11:00 p. m.",
+ "envio": 5,
+ "ejemplo": true,
+ "secciones": [
+  {
+   "id": "promos",
+   "nombre": "Promociones",
+   "platos": [
+    {
+     "id": "x1",
+     "nombre": "Pizzas familiares",
+     "detalle": "Dos pizzas clásicas: pepperoni, hawaiana o americana",
+     "precio": 42.9,
+     "sello": "2x1",
+     "elige": [
+      {
+       "titulo": "Primera pizza",
+       "de": [
+        "Pepperoni",
+        "Hawaiana",
+        "Americana"
+       ]
+      },
+      {
+       "titulo": "Segunda pizza",
+       "de": [
+        "Pepperoni",
+        "Hawaiana",
+        "Americana"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "x2",
+     "nombre": "Pizzas medianas",
+     "detalle": "Dos pizzas clásicas: pepperoni, hawaiana o americana",
+     "precio": 32.9,
+     "sello": "2x1",
+     "elige": [
+      {
+       "titulo": "Primera pizza",
+       "de": [
+        "Pepperoni",
+        "Hawaiana",
+        "Americana"
+       ]
+      },
+      {
+       "titulo": "Segunda pizza",
+       "de": [
+        "Pepperoni",
+        "Hawaiana",
+        "Americana"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "x3",
+     "nombre": "Pollo entero + chaufa",
+     "detalle": "Pollo a la brasa con fuente de arroz chaufa",
+     "precio": 84
+    },
+    {
+     "id": "x4",
+     "nombre": "Banquete de alitas",
+     "detalle": "Alitas para compartir, papas y dos salsas",
+     "precio": 58
+    }
+   ]
+  },
+  {
+   "id": "brasa",
+   "nombre": "Pollos a la brasa",
+   "platos": [
+    {
+     "id": "p1",
+     "nombre": "Pollo entero",
+     "detalle": "Papas, ensalada y cremas",
+     "precio": 68
+    },
+    {
+     "id": "p2",
+     "nombre": "Medio pollo",
+     "detalle": "Papas, ensalada y cremas",
+     "precio": 36
+    },
+    {
+     "id": "p3",
+     "nombre": "Cuarto de pollo",
+     "detalle": "Papas y ensalada",
+     "precio": 20
+    },
+    {
+     "id": "p5",
+     "nombre": "Medio pollo parrillero",
+     "detalle": "Papas, ensalada y dos cremas",
+     "precio": 38
+    }
+   ]
+  },
+  {
+   "id": "broaster",
+   "nombre": "Broaster y mostritos",
+   "platos": [
+    {
+     "id": "r1",
+     "nombre": "Broaster, 2 piezas",
+     "detalle": "Con papas fritas",
+     "precio": 18
+    },
+    {
+     "id": "r2",
+     "nombre": "Broaster, 3 piezas",
+     "detalle": "Con papas fritas",
+     "precio": 24
+    },
+    {
+     "id": "r3",
+     "nombre": "Broaster familiar",
+     "detalle": "Papas y tres cremas",
+     "precio": 45
+    },
+    {
+     "id": "r4",
+     "nombre": "Canasta broaster",
+     "detalle": "Piezas crocantes con papas",
+     "precio": 28
+    },
+    {
+     "id": "r5",
+     "nombre": "Mostrito broaster",
+     "detalle": "Chaufa y papas fritas",
+     "precio": 24
+    },
+    {
+     "id": "r6",
+     "nombre": "Mostrito a lo pobre",
+     "detalle": "Chaufa, papas y huevo frito",
+     "precio": 26
+    }
+   ]
+  },
+  {
+   "id": "alitas",
+   "nombre": "Alitas y piqueos",
+   "platos": [
+    {
+     "id": "l1",
+     "nombre": "Alitas, 6 unidades",
+     "detalle": "Con papas fritas",
+     "precio": 22
+    },
+    {
+     "id": "l2",
+     "nombre": "Alitas acevichadas",
+     "detalle": "Con papas fritas",
+     "precio": 26
+    },
+    {
+     "id": "l3",
+     "nombre": "Alitas, 12 unidades",
+     "detalle": "Tres salsas y papas",
+     "precio": 40
+    },
+    {
+     "id": "s1",
+     "nombre": "Salchipapa a lo pobre",
+     "detalle": "Hot dog, tocino y huevo",
+     "precio": 20
+    },
+    {
+     "id": "s2",
+     "nombre": "Salchipapa familiar",
+     "detalle": "Papas y hot dogs con salsas",
+     "precio": 32
+    },
+    {
+     "id": "s3",
+     "nombre": "Choripán a lo pobre",
+     "detalle": "Huevo frito y papas",
+     "precio": 18
+    },
+    {
+     "id": "s4",
+     "nombre": "Bolitas de hot dog",
+     "detalle": "Crocantes, con papas",
+     "precio": 18
+    }
+   ]
+  },
+  {
+   "id": "burgers",
+   "nombre": "Hamburguesas",
+   "platos": [
+    {
+     "id": "h1",
+     "nombre": "Clásica",
+     "detalle": "Lechuga, tomate y papas al hilo",
+     "precio": 14
+    },
+    {
+     "id": "h2",
+     "nombre": "Con queso",
+     "detalle": "Carne y queso derretido",
+     "precio": 15
+    },
+    {
+     "id": "h3",
+     "nombre": "Doble con queso",
+     "detalle": "Doble carne y doble queso",
+     "precio": 21
+    },
+    {
+     "id": "h4",
+     "nombre": "Royal",
+     "detalle": "Queso, tocino y huevo",
+     "precio": 20
+    },
+    {
+     "id": "h5",
+     "nombre": "A lo pobre",
+     "detalle": "Queso, plátano y huevo",
+     "precio": 19
+    },
+    {
+     "id": "h6",
+     "nombre": "Barbacoa",
+     "detalle": "Queso, cebolla y salsa BBQ",
+     "precio": 19
+    }
+   ]
+  },
+  {
+   "id": "pizzas",
+   "nombre": "Pizzas familiares",
+   "platos": [
+    {
+     "id": "z1",
+     "nombre": "Pepperoni",
+     "detalle": "Mozzarella y pepperoni",
+     "precio": 34
+    },
+    {
+     "id": "z2",
+     "nombre": "Hawaiana",
+     "detalle": "Jamón y piña",
+     "precio": 34
+    },
+    {
+     "id": "z3",
+     "nombre": "Suprema",
+     "detalle": "Carne, champiñones, pimiento y cebolla",
+     "precio": 39
+    },
+    {
+     "id": "z4",
+     "nombre": "Carnívora",
+     "detalle": "Tocino, salchicha y pepperoni",
+     "precio": 39
+    },
+    {
+     "id": "z5",
+     "nombre": "Pan al ajo",
+     "detalle": "Con mantequilla y perejil",
+     "precio": 10
+    },
+    {
+     "id": "z6",
+     "nombre": "Pan al ajo con queso",
+     "detalle": "Gratinado con mozzarella",
+     "precio": 14
+    }
+   ]
+  },
+  {
+   "id": "criollos",
+   "nombre": "Chaufas y criollos",
+   "platos": [
+    {
+     "id": "k1",
+     "nombre": "Arroz chaufa de pollo",
+     "detalle": "Al wok, con cebolla china",
+     "precio": 18
+    },
+    {
+     "id": "k2",
+     "nombre": "Chaufa a la brasa",
+     "detalle": "Con pollo a la brasa y huevo",
+     "precio": 22
+    },
+    {
+     "id": "k3",
+     "nombre": "Aeropuerto",
+     "detalle": "Chaufa con fideos y tortilla",
+     "precio": 22
+    },
+    {
+     "id": "k4",
+     "nombre": "Lomo saltado",
+     "detalle": "Con papas fritas y arroz",
+     "precio": 28
+    },
+    {
+     "id": "k5",
+     "nombre": "Tallarines verdes con bistec",
+     "detalle": "Salsa de albahaca y espinaca",
+     "precio": 27
+    },
+    {
+     "id": "k6",
+     "nombre": "Seco con frejoles",
+     "detalle": "Con arroz blanco",
+     "precio": 25
+    },
+    {
+     "id": "k7",
+     "nombre": "Ají de gallina",
+     "detalle": "Arroz, huevo y aceituna",
+     "precio": 20
+    },
+    {
+     "id": "k8",
+     "nombre": "Arroz con pollo",
+     "detalle": "Con sarza criolla",
+     "precio": 20
+    },
+    {
+     "id": "k9",
+     "nombre": "Milanesa de pollo",
+     "detalle": "Arroz, papas y ensalada",
+     "precio": 22
+    },
+    {
+     "id": "k10",
+     "nombre": "Tallarines rojos con pollo",
+     "detalle": "En salsa de tomate",
+     "precio": 18
+    },
+    {
+     "id": "k11",
+     "nombre": "Estofado de pollo",
+     "detalle": "Papa, zanahoria y arroz",
+     "precio": 18
+    }
+   ]
+  },
+  {
+   "id": "extras",
+   "nombre": "Porciones y extras",
+   "platos": [
+    {
+     "id": "e1",
+     "nombre": "Papas fritas familiares",
+     "detalle": "Para compartir",
+     "precio": 14
+    },
+    {
+     "id": "e2",
+     "nombre": "Papas fritas personales",
+     "detalle": "Recién hechas",
+     "precio": 8
+    },
+    {
+     "id": "e3",
+     "nombre": "Arroz chaufa",
+     "detalle": "Porción con huevo",
+     "precio": 12
+    },
+    {
+     "id": "e4",
+     "nombre": "Arroz blanco",
+     "detalle": "Porción",
+     "precio": 5
+    },
+    {
+     "id": "e5",
+     "nombre": "Ensalada fresca",
+     "detalle": "Lechuga, tomate y pepino",
+     "precio": 9
+    },
+    {
+     "id": "e6",
+     "nombre": "Cremas",
+     "detalle": "Surtidas",
+     "precio": 5
+    },
+    {
+     "id": "e7",
+     "nombre": "Huevo frito",
+     "detalle": "Una unidad",
+     "precio": 3
+    },
+    {
+     "id": "e8",
+     "nombre": "Tocino",
+     "detalle": "Porción",
+     "precio": 6
+    },
+    {
+     "id": "e9",
+     "nombre": "Queso",
+     "detalle": "Porción",
+     "precio": 4
+    },
+    {
+     "id": "e10",
+     "nombre": "Carne extra",
+     "detalle": "A la parrilla",
+     "precio": 7
+    }
+   ]
+  },
+  {
+   "id": "postres",
+   "nombre": "Postres",
+   "platos": [
+    {
+     "id": "t1",
+     "nombre": "Helado de dos bolas",
+     "detalle": "Vainilla y chocolate",
+     "precio": 10
+    },
+    {
+     "id": "t2",
+     "nombre": "Torta de vainilla",
+     "detalle": "Con crema chantillí",
+     "precio": 11
+    },
+    {
+     "id": "t3",
+     "nombre": "Cheesecake de fresa",
+     "detalle": "Con salsa de fresa",
+     "precio": 13
+    },
+    {
+     "id": "t4",
+     "nombre": "Torta de chocolate",
+     "detalle": "Tres capas con fudge",
+     "precio": 11
+    },
+    {
+     "id": "t5",
+     "nombre": "Brownie",
+     "detalle": "Bañado en chocolate",
+     "precio": 9
+    },
+    {
+     "id": "t6",
+     "nombre": "Copa de fresa y chocolate",
+     "detalle": "Capas de crema y brownie",
+     "precio": 13
+    },
+    {
+     "id": "t7",
+     "nombre": "Dúo brownie y copa",
+     "detalle": "Brownie y copa de galleta",
+     "precio": 19
+    }
+   ]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "Bebidas",
+   "platos": [
+    {
+     "id": "b1",
+     "nombre": "Chicha morada",
+     "detalle": "Jarra",
+     "precio": 14
+    },
+    {
+     "id": "b2",
+     "nombre": "Limonada",
+     "detalle": "Vaso",
+     "precio": 7
+    },
+    {
+     "id": "b3",
+     "nombre": "Maracuyá",
+     "detalle": "Vaso",
+     "precio": 7
+    },
+    {
+     "id": "b4",
+     "nombre": "Té helado",
+     "detalle": "Vaso",
+     "precio": 6
+    },
+    {
+     "id": "b5",
+     "nombre": "Inca Kola personal",
+     "detalle": "Helada",
+     "precio": 4
+    },
+    {
+     "id": "b6",
+     "nombre": "Coca-Cola grande",
+     "detalle": "Helada",
+     "precio": 10
+    },
+    {
+     "id": "b7",
+     "nombre": "Fanta grande",
+     "detalle": "Helada",
+     "precio": 10
+    },
+    {
+     "id": "b8",
+     "nombre": "Sprite grande",
+     "detalle": "Helada",
+     "precio": 10
+    },
+    {
+     "id": "b9",
+     "nombre": "Guaraná personal",
+     "detalle": "Helada",
+     "precio": 4
+    },
+    {
+     "id": "b10",
+     "nombre": "Agua Cielo",
+     "detalle": "Sin gas",
+     "precio": 3
+    }
+   ]
+  }
+ ]
+}
